@@ -6,7 +6,7 @@
 
 1. **Extract the ZIP file.** Open a terminal in the folder containing the download and run:
    ```bash
-   unzip control-center-cinnamon.zip -d control-center
+   unzip Control-Center.zip -d control-center
    cd control-center
    ```
 
