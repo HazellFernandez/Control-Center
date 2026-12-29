@@ -6,7 +6,7 @@
 
 1. **Extract the ZIP file.** Open a terminal in the folder containing the download and run:
    ```bash
-   unzip Control-Center.zip -d control-center
+   unzip Control-Center-main.zip -d control-center
    cd control-center
    ```
 
