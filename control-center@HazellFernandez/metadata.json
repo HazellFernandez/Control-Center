@@ -1,0 +1,7 @@
+{
+  "uuid": "control-center@HazellFernandez",
+  "name": "Control Center",
+  "description": "macOS-style Control Center for Cinnamon",
+  "version": "1.4.0",
+  "max-instances": 1
+}

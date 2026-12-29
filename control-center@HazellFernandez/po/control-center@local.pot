@@ -1,0 +1,154 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "On"
+msgstr ""
+
+msgid "Off"
+msgstr ""
+
+msgid "Application not found"
+msgstr ""
+
+msgid "Bluetooth service unavailable"
+msgstr ""
+
+msgid "battery not reported"
+msgstr ""
+
+msgid "battery %s"
+msgstr ""
+
+msgid "Connected:"
+msgstr ""
+
+msgid "No devices connected"
+msgstr ""
+
+msgid "No battery detected"
+msgstr ""
+
+msgid "Charging"
+msgstr ""
+
+msgid "On battery"
+msgstr ""
+
+msgid "Full"
+msgstr ""
+
+msgid "Not charging"
+msgstr ""
+
+msgid "Do Not Disturb"
+msgstr ""
+
+msgid "Night Light"
+msgstr ""
+
+msgid "Dark Mode"
+msgstr ""
+
+msgid "Screenshot"
+msgstr ""
+
+msgid "Network Settings"
+msgstr ""
+
+msgid "Network Connections (advanced)"
+msgstr ""
+
+msgid "Bluetooth Manager"
+msgstr ""
+
+msgid "Checking devices..."
+msgstr ""
+
+msgid "Brightness"
+msgstr ""
+
+msgid "Volume"
+msgstr ""
+
+msgid "No media"
+msgstr ""
+
+msgid "Power Management"
+msgstr ""
+
+msgid "Screenshot saved"
+msgstr ""
+
+msgid "Screenshot failed"
+msgstr ""
+
+msgid "Check the destination folder permissions."
+msgstr ""
+
+msgid "Install it with:"
+msgstr ""
+
+msgid "Not connected"
+msgstr ""
+
+msgid "Unavailable"
+msgstr ""
+
+msgid "Full screen"
+msgstr ""
+
+msgid "Select area"
+msgstr ""
+
+msgid "Playing media"
+msgstr ""
+
+msgid "Panel icon"
+msgstr ""
+
+msgid "Choose a theme icon or an image file (PNG/SVG)"
+msgstr ""
+
+msgid "Button and window theme"
+msgstr ""
+
+msgid "Dark glass"
+msgstr ""
+
+msgid "Light glass"
+msgstr ""
+
+msgid "Dark solid"
+msgstr ""
+
+msgid "Light solid"
+msgstr ""
+
+msgid "Background opacity (%)"
+msgstr ""
+
+msgid "Only applies to Glass themes"
+msgstr ""
+
+msgid "Button opacity (%)"
+msgstr ""
+
+msgid "Active button color"
+msgstr ""
+
+msgid "Screenshot mode"
+msgstr ""
+
+msgid "Screenshot folder"
+msgstr ""
+
+msgid "Empty = Pictures/Screenshots"
+msgstr ""
+
+msgid "Control Center"
+msgstr ""
+
+msgid "macOS-style Control Center for Cinnamon"
+msgstr ""
