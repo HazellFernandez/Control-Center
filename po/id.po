@@ -1,0 +1,156 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: id\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "On"
+msgstr "Aktif"
+
+msgid "Off"
+msgstr "Mati"
+
+msgid "Application not found"
+msgstr "Aplikasi tidak ditemukan"
+
+msgid "Bluetooth service unavailable"
+msgstr "Layanan Bluetooth tidak tersedia"
+
+msgid "battery not reported"
+msgstr "baterai tidak dilaporkan"
+
+msgid "battery %s"
+msgstr "baterai %s"
+
+msgid "Connected:"
+msgstr "Terhubung:"
+
+msgid "No devices connected"
+msgstr "Tidak ada perangkat terhubung"
+
+msgid "No battery detected"
+msgstr "Baterai tidak terdeteksi"
+
+msgid "Charging"
+msgstr "Mengisi daya"
+
+msgid "On battery"
+msgstr "Memakai baterai"
+
+msgid "Full"
+msgstr "Penuh"
+
+msgid "Not charging"
+msgstr "Tidak mengisi"
+
+msgid "Do Not Disturb"
+msgstr "Jangan Ganggu"
+
+msgid "Night Light"
+msgstr "Night Light"
+
+msgid "Dark Mode"
+msgstr "Mode Gelap"
+
+msgid "Screenshot"
+msgstr "Screenshot"
+
+msgid "Network Settings"
+msgstr "Pengaturan Network"
+
+msgid "Network Connections (advanced)"
+msgstr "Koneksi Jaringan (lanjutan)"
+
+msgid "Bluetooth Manager"
+msgstr "Bluetooth Manager"
+
+msgid "Checking devices..."
+msgstr "Memeriksa perangkat..."
+
+msgid "Brightness"
+msgstr "Kecerahan"
+
+msgid "Volume"
+msgstr "Suara"
+
+msgid "No media"
+msgstr "Tidak ada media"
+
+msgid "Power Management"
+msgstr "Manajemen Daya"
+
+msgid "Screenshot saved"
+msgstr "Screenshot tersimpan"
+
+msgid "Screenshot failed"
+msgstr "Screenshot gagal"
+
+msgid "Check the destination folder permissions."
+msgstr "Periksa izin folder tujuan."
+
+msgid "Install it with:"
+msgstr "Pasang dengan:"
+
+msgid "Not connected"
+msgstr "Tidak terhubung"
+
+msgid "Unavailable"
+msgstr "Tidak tersedia"
+
+msgid "Full screen"
+msgstr "Layar penuh"
+
+msgid "Select area"
+msgstr "Pilih area"
+
+msgid "Playing media"
+msgstr "Media diputar"
+
+msgid "Panel icon"
+msgstr "Ikon panel"
+
+msgid "Choose a theme icon or an image file (PNG/SVG)"
+msgstr "Pilih ikon dari tema atau berkas gambar (PNG/SVG)"
+
+msgid "Button and window theme"
+msgstr "Tema tombol dan jendela"
+
+msgid "Dark glass"
+msgstr "Glass gelap"
+
+msgid "Light glass"
+msgstr "Glass terang"
+
+msgid "Dark solid"
+msgstr "Solid gelap"
+
+msgid "Light solid"
+msgstr "Solid terang"
+
+msgid "Background opacity (%)"
+msgstr "Kepekatan latar (%)"
+
+msgid "Only applies to Glass themes"
+msgstr "Hanya berlaku untuk tema Glass"
+
+msgid "Button opacity (%)"
+msgstr "Kepekatan tombol (%)"
+
+msgid "Active button color"
+msgstr "Warna tombol aktif"
+
+msgid "Screenshot mode"
+msgstr "Mode screenshot"
+
+msgid "Screenshot folder"
+msgstr "Folder screenshot"
+
+msgid "Empty = Pictures/Screenshots"
+msgstr "Kosong = Pictures/Screenshots"
+
+msgid "Control Center"
+msgstr "Control Center"
+
+msgid "macOS-style Control Center for Cinnamon"
+msgstr "Control Center bergaya macOS untuk Cinnamon"
