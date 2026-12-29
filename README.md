@@ -1,4 +1,6 @@
-# Control-Center
+# Cinnamon Control-Center
+
+<p align="center"><img width="700" src="https://ik.imagekit.io/jayasampurna02/Github/Screenshot%202026-12-29%2012-33-06.262.png" /></p>
 
 **Requirements:** Linux Mint with Cinnamon, `nmcli` (NetworkManager) and `rfkill`. Bluetooth Manager needs Blueman or Blueberry.
 
